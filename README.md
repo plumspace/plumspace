@@ -1,4 +1,4 @@
-<img src="./assets/plum.svg" width="100%" alt="Plum — One question a day">
+<img src="./assets/one-question-a-day.svg" width="100%" alt="Plum — One question a day">
 
 ## Research notes · 연구 기록
 

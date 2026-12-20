@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 256" width="1280" height="256" role="img" aria-labelledby="title subtitle">
+  <title id="title">Plum</title>
+  <desc id="subtitle">Python tools and benchmarks. A family of violet Bézier curves flows across a dark background.</desc>
+  <defs>
+    <radialGradient id="field" cx="80%" cy="54%" r="75%">
+      <stop stop-color="#21123f"/>
+      <stop offset=".7" stop-color="#100d21"/>
+      <stop offset="1" stop-color="#090814"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" x2="1">
+      <stop stop-color="#8054ef" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#8563fa"/>
+      <stop offset=".4" stop-color="#c5acff"/>
+      <stop offset=".58" stop-color="#a361ff"/>
+      <stop offset=".78" stop-color="#9233f5"/>
+      <stop offset="1" stop-color="#ccaaff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1280" height="256" rx="26"/></clipPath>
+  </defs>
+  <rect width="1280" height="256" rx="26" fill="url(#field)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.8" clip-path="url(#frame)">
+    <path d="M431 274 C610 290 705 -96 882 68 S1139 310 1351 5"/>
+    <path d="M431 273 C610 286 705 -83 882 71 S1139 298 1351 7"/>
+    <path d="M431 271 C610 282 705 -71 882 74 S1139 286 1351 8"/>
+    <path d="M431 270 C610 278 705 -58 882 77 S1139 274 1351 10"/>
+    <path d="M431 268 C610 274 705 -45 882 80 S1139 262 1351 11"/>
+    <path d="M431 267 C610 271 705 -33 882 83 S1139 251 1351 13"/>
+    <path d="M431 266 C610 267 705 -20 882 86 S1139 239 1351 15"/>
+    <path d="M431 264 C610 263 705 -7 882 88 S1139 227 1351 16"/>
+    <path d="M431 263 C610 259 705 6 882 91 S1139 215 1351 18"/>
+    <path d="M431 261 C610 255 705 18 882 94 S1139 203 1351 19"/>
+    <path d="M431 260 C610 251 705 31 882 97 S1139 191 1351 21"/>
+    <path d="M431 258 C610 247 705 44 882 100 S1139 179 1351 22"/>
+    <path d="M431 257 C610 243 705 56 882 103 S1139 167 1351 24"/>
+    <path d="M431 256 C610 239 705 69 882 106 S1139 155 1351 26"/>
+    <path d="M431 254 C610 236 705 82 882 109 S1139 144 1351 27"/>
+    <path d="M431 253 C610 232 705 94 882 112 S1139 132 1351 29"/>
+    <path d="M431 251 C610 228 705 107 882 115 S1139 120 1351 30"/>
+    <path d="M431 250 C610 224 705 120 882 118 S1139 108 1351 32"/>
+    <path d="M431 249 C610 220 705 133 882 121 S1139 96 1351 34"/>
+    <path d="M431 247 C610 216 705 145 882 123 S1139 84 1351 35"/>
+    <path d="M431 246 C610 212 705 158 882 126 S1139 72 1351 37"/>
+    <path d="M431 244 C610 208 705 171 882 129 S1139 60 1351 38"/>
+    <path d="M431 243 C610 204 705 183 882 132 S1139 48 1351 40"/>
+    <path d="M431 241 C610 201 705 196 882 135 S1139 37 1351 41"/>
+    <path d="M431 240 C610 197 705 209 882 138 S1139 25 1351 43"/>
+    <path d="M431 239 C610 193 705 221 882 141 S1139 13 1351 45"/>
+    <path d="M431 237 C610 189 705 234 882 144 S1139 1 1351 46"/>
+    <path d="M431 236 C610 185 705 247 882 147 S1139 -11 1351 48"/>
+    <path d="M431 234 C610 181 705 259 882 150 S1139 -23 1351 49"/>
+    <path d="M431 233 C610 177 705 272 882 153 S1139 -35 1351 51"/>
+    <path d="M431 232 C610 173 705 285 882 156 S1139 -47 1351 53"/>
+    <path d="M431 230 C610 169 705 298 882 158 S1139 -59 1351 54"/>
+    <path d="M431 229 C610 166 705 310 882 161 S1139 -70 1351 56"/>
+    <path d="M431 227 C610 162 705 323 882 164 S1139 -82 1351 57"/>
+    <path d="M431 226 C610 158 705 336 882 167 S1139 -94 1351 59"/>
+    <path d="M431 224 C610 154 705 348 882 170 S1139 -106 1351 60"/>
+    <path d="M431 223 C610 150 705 361 882 173 S1139 -118 1351 62"/>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="66" y="137" fill="#faf8ff" font-size="105" font-weight="700" letter-spacing="-5">Plum</text>
+    <text x="71" y="193" fill="#c2afff" font-size="31" letter-spacing=".3">Python tools &amp; benchmarks</text>
+  </g>
+</svg>

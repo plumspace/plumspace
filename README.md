@@ -1,4 +1,6 @@
-<img src="./assets/plum.svg" width="100%" alt="Plum — Python tools and benchmarks">
+<img src="./assets/plum.svg" width="100%" alt="Plum — One question a day">
+
+## Research notes · 연구 기록
 
 ### [zipstage-check](https://github.com/plumspace/zipstage-check)
 

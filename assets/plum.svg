@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 256" width="1280" height="256" role="img" aria-labelledby="title subtitle">
   <title id="title">Plum</title>
-  <desc id="subtitle">Python tools and benchmarks. A family of violet Bézier curves flows across a dark background.</desc>
+  <desc id="subtitle">One question a day. A family of violet Bézier curves flows across a dark background.</desc>
   <defs>
     <radialGradient id="field" cx="80%" cy="54%" r="75%">
       <stop stop-color="#21123f"/>
@@ -59,6 +59,6 @@
   </g>
   <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
     <text x="66" y="137" fill="#faf8ff" font-size="105" font-weight="700" letter-spacing="-5">Plum</text>
-    <text x="71" y="193" fill="#c2afff" font-size="31" letter-spacing=".3">Python tools &amp; benchmarks</text>
+    <text x="71" y="193" fill="#c2afff" font-size="31" letter-spacing=".3">One question a day</text>
   </g>
 </svg>

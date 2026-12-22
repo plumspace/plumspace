@@ -3,6 +3,15 @@
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-22 -->
+### 2026-12-22 · mikedh/trimesh
+
+I proposed converting the graph once per cross section so separate contours can reuse it. On a cycloidal assembly, the median time to compute seven sections fell from 85.56 to 59.93 ms. A single cut through a simple block was 0.9% slower.
+
+3D 모델의 한 단면에 여러 윤곽선이 있을 때 그래프를 한 번만 변환하도록 제안했습니다. 사이클로이드 조립 모델의 단면 7개를 만드는 시간 중앙값은 85.56ms에서 59.93ms로 줄었습니다. 단순한 블록을 한 번 자르는 데는 0.9% 더 걸렸습니다.
+
+[PR #2780](https://github.com/mikedh/trimesh/pull/2780) · [Measurements · 측정 자료](https://github.com/plumspace/trimesh/tree/54d8eb67dee8dd1328988823d2c358b7b2c69203/benchmarks/traversal-csr)
+
 <!-- plum:date 2026-12-21 -->
 ### 2026-12-21 · markedjs/marked
 

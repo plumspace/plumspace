@@ -3,6 +3,15 @@
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-23 -->
+### 2026-12-23 · Turfjs/turf
+
+I changed how Turf queues nearby points for DBSCAN. With a 1 km radius, median time to group 1,142 bus route vertices fell from 11.54 to 5.79 ms. For 1,200 isolated points, the two runs took 0.7% and 7.1% longer.
+
+Turf의 DBSCAN에서 같은 점을 대기열에 한 번만 넣도록 바꿨습니다. 버스 노선 좌표 1,142개를 반경 1km로 묶는 시간 중앙값은 11.54ms에서 5.79ms로 줄었습니다. 서로 떨어진 점 1,200개는 두 차례 실험에서 각각 0.7%, 7.1% 느려졌습니다.
+
+[PR #3242](https://github.com/Turfjs/turf/pull/3242) · [Measurements · 측정 자료](https://github.com/plumspace/turf/tree/c0382c39520dfe041d5210f53535dfc42c9c1d40/benchmarks/dbscan-queue)
+
 <!-- plum:date 2026-12-22 -->
 ### 2026-12-22 · mikedh/trimesh
 

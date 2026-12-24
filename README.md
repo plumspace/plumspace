@@ -3,6 +3,15 @@
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-24 -->
+### 2026-12-24 · mozman/ezdxf
+
+I changed ezdxf to add vertices in batches. Converting 193 map rings with 5,667 vertices to DXF polylines took a median of 9.94 ms, down from 31.16 ms. Peak traced memory rose by 5 KB. A single point took 3.5% longer.
+
+ezdxf에서 꼭짓점을 한꺼번에 추가하도록 바꿨습니다. 꼭짓점 5,667개로 이루어진 지도 경계선 193개를 DXF 폴리선으로 변환하는 데 걸린 시간의 중앙값은 31.16ms에서 9.94ms로 줄었습니다. 최대 메모리 사용량은 측정 기준으로 5KB 늘었고, 점 하나를 넣을 때는 3.5% 더 걸렸습니다.
+
+[PR #1552](https://github.com/mozman/ezdxf/pull/1552) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/7fd76a04876e1240c15a9ff860216600dbe40d9f/benchmarks/lwpolyline-points)
+
 <!-- plum:date 2026-12-23 -->
 ### 2026-12-23 · Turfjs/turf
 
@@ -20,15 +29,6 @@ I proposed converting the graph once per cross section so separate contours can 
 3D 모델의 한 단면에 여러 윤곽선이 있을 때 그래프를 한 번만 변환하도록 제안했습니다. 사이클로이드 조립 모델의 단면 7개를 만드는 시간 중앙값은 85.56ms에서 59.93ms로 줄었습니다. 단순한 블록을 한 번 자르는 데는 0.9% 더 걸렸습니다.
 
 [PR #2780](https://github.com/mikedh/trimesh/pull/2780) · [Measurements · 측정 자료](https://github.com/plumspace/trimesh/tree/54d8eb67dee8dd1328988823d2c358b7b2c69203/benchmarks/traversal-csr)
-
-<!-- plum:date 2026-12-21 -->
-### 2026-12-21 · markedjs/marked
-
-I proposed a simpler way to split Markdown table rows when every pipe is a separator. On Node 24, median parsing time for an emoji reference with 100 tables fell from 12.97 to 10.91 ms. Prose without tables took about 3% longer.
-
-한 행의 세로줄이 모두 칸 구분자라면 그 행을 바로 나누도록 제안했습니다. Node 24에서 표 100개가 든 이모지 문서의 파싱 시간 중앙값은 12.97ms에서 10.91ms로 줄었습니다. 표 없는 글은 약 3% 느렸습니다.
-
-[PR #4482](https://github.com/markedjs/marked/pull/4482) · [Measurements · 측정 자료](https://github.com/plumspace/marked/tree/b71f557f7b07967077308bc2a2043f80cdd5b409/benchmarks/table-splitting)
 
 [Daily archive · 일별 기록](research/README.md)
 

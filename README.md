@@ -1,5 +1,13 @@
 <img src="./assets/one-question-a-day.svg" width="100%" alt="Plum — One question a day">
 
+## [Plum Steps](https://github.com/plumspace/plum-steps)
+
+Turn a screen recording into a clickable guide. Share one HTML file and drop it back into the editor to make changes. Your media stays on your device.
+
+화면 녹화로 클릭하며 따라 할 수 있는 가이드를 만듭니다. 영상을 서버에 올리지 않고, HTML 파일 하나로 공유하고 다시 편집할 수 있습니다.
+
+[Open editor · 편집기](https://plumspace.github.io/plum-steps/) · [한국어 사용법](https://plumspace.github.io/plum-steps/guide-ko.html) · [Offline download · 오프라인 다운로드](https://github.com/plumspace/plum-steps/releases/latest)
+
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->

@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2026-12-26 -->
+### 2026-12-26 · mozman/ezdxf
+
+Following a maintainer’s suggestion, I changed ezdxf to read the vertex format once per batch of points. Rebuilding 59 map polylines with 5,650 vertices took a median of 4.45 ms, down from 7.93 ms. Empty input took 2.0% longer.
+
+관리자의 제안에 따라 ezdxf에서 꼭짓점을 한 묶음씩 추가할 때 형식을 한 번만 해석하도록 바꿨습니다. 꼭짓점 5,650개로 이루어진 지도 경계선 59개를 다시 만드는 시간의 중앙값이 7.93ms에서 4.45ms로 줄었습니다. 빈 입력은 2.0% 더 걸렸습니다.
+
+[PR #1584](https://github.com/mozman/ezdxf/pull/1584) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/5f4e37fca088b275d69482efbc4b23c6262e1027/benchmarks/lwpolyline-format)
+
 <!-- plum:date 2026-12-24 -->
 ### 2026-12-24 · mozman/ezdxf
 

@@ -1,12 +1,31 @@
 <img src="./assets/one-question-a-day.svg" width="100%" alt="Plum — One question a day">
 
-## [Plum Steps](https://github.com/plumspace/plum-steps)
+I take a question from an open-source project, measure it, and share the code and the cases that got slower.
 
-Turn a screen recording into a clickable guide. Share one HTML file and drop it back into the editor to make changes. Your media stays on your device.
+오픈소스에서 매일 한 가지 질문을 골라 직접 실험합니다. 바꾼 코드와 더 느려진 조건도 함께 공개합니다.
 
-화면 녹화로 클릭하며 따라 할 수 있는 가이드를 만듭니다. 영상을 서버에 올리지 않고, HTML 파일 하나로 공유하고 다시 편집할 수 있습니다.
+[Research notebook](https://plumspace.github.io/) · [한국어 연구 노트](https://plumspace.github.io/ko/) · [GitHub](https://github.com/plumspace?tab=repositories)
 
-[Open editor · 편집기](https://plumspace.github.io/plum-steps/) · [한국어 사용법](https://plumspace.github.io/plum-steps/guide-ko.html) · [Offline download · 오프라인 다운로드](https://github.com/plumspace/plum-steps/releases/latest)
+## Tools · 직접 만든 도구
+
+| Project | What it does · 쓰임새 |
+| --- | --- |
+| [Plum Steps](https://plumspace.github.io/plum-steps/) | Turn a screen recording into a clickable, editable HTML guide.<br>화면 녹화를 클릭하며 따라 하는 가이드로 만듭니다. [사용 예제](https://plumspace.github.io/ko/guide.html) · [Source](https://github.com/plumspace/plum-steps) |
+| [Plum Bench](https://plumspace.github.io/compare/) | Compare timings locally and export an SVG chart or Markdown table.<br>측정값으로 PR에 넣을 표와 그래프를 만듭니다. [한국어](https://plumspace.github.io/ko/compare/) · [Offline](https://plumspace.github.io/compare/plum-bench.html) |
+| [zipstage-check](https://github.com/plumspace/zipstage-check) | Compare a release ZIP with its staging folder in CI or on your machine.<br>배포 ZIP에 빠지거나 잘못 들어간 파일을 확인합니다. [사용법](https://github.com/plumspace/zipstage-check/blob/main/README.ko.md) · [Benchmarks](https://github.com/plumspace/zipstage-check/tree/main/benchmarks) |
+
+## Merged upstream · 병합된 기여
+
+| Pull request | Workload · 측정 조건 | Measured result · 측정 결과 |
+| --- | --- | ---: |
+| [FontTools #4574](https://github.com/fonttools/fonttools/pull/4574) | All widths in four Noto CJK fonts · 글꼴 네 종의 전체 글자 폭 | [10.8–11.1× faster](https://plumspace.github.io/notes/fonttools-varc/) |
+| [Marked #4482](https://github.com/markedjs/marked/pull/4482) | Parse an emoji guide · 표 100개가 든 이모지 문서 | [12.97 → 10.91 ms](https://plumspace.github.io/notes/marked-tables/) |
+| [ezdxf #1552](https://github.com/mozman/ezdxf/pull/1552) | Convert 193 water rings · 수역 경계 고리 193개 | [31.16 → 9.94 ms](https://plumspace.github.io/notes/ezdxf-batches/) |
+| [ezdxf #1584](https://github.com/mozman/ezdxf/pull/1584) | Rebuild 59 map polylines · 지도 경계선 59개 | [7.93 → 4.45 ms](https://plumspace.github.io/notes/ezdxf-format/) |
+
+Each result is for the named workload. Follow the numbers for raw samples and trade-offs.
+
+각 수치는 해당 조건에서 측정한 결과입니다. [한국어 노트](https://plumspace.github.io/ko/#notes)에서 입력 조건을 바꿔 원자료를 볼 수 있습니다.
 
 ## Research notes · 연구 기록
 
@@ -41,19 +60,3 @@ Turf의 DBSCAN에서 같은 점을 대기열에 한 번만 넣도록 바꿨습�
 [Daily archive · 일별 기록](research/README.md)
 
 <!-- /plum:daily -->
-
-### [zipstage-check](https://github.com/plumspace/zipstage-check)
-
-I built a Python CLI and GitHub Action to catch missing, extra or changed files in a release ZIP. On five Python wheels, I cut the median time to find duplicate files from **109.12 ms to 38.38 ms**.
-
-배포용 ZIP에 빠지거나 잘못 들어간 파일을 찾는 파이썬 도구입니다. 중복 파일을 찾을 때는 크기와 CRC로 후보를 좁힌 뒤 실제 내용을 비교합니다.
-
-[Release · 설치](https://github.com/plumspace/zipstage-check/releases/tag/v0.1.0)　 [한국어 안내](https://github.com/plumspace/zipstage-check/blob/main/README.ko.md)　 [Benchmarks · 성능 실험](https://github.com/plumspace/zipstage-check/tree/main/benchmarks)
-
-### [FontTools · VARC](https://github.com/fonttools/fonttools/pull/4574)
-
-I proposed reusing glyph positions and copying only the data that changes during drawing. On four Noto CJK test fonts, reading every glyph width was **10.8–11.1× faster** with CPython 3.14.
-
-글자를 찾을 때마다 목록을 훑는 대신 이미 찾은 위치를 재사용하도록 제안했습니다. 두 글자만 읽을 때는 색인 생성 비용이 더 들기 때문에, 짧은 작업과 전체 글꼴을 처리하는 작업을 따로 측정했습니다.
-
-[Pull request #4574 · 변경 제안](https://github.com/fonttools/fonttools/pull/4574)　 [Code & measurements · 재현 방법과 원자료](https://github.com/plumspace/fonttools/tree/c8f5ce3056cd73012610aec79f4964a8e2c82392/Benchmarks/varc)

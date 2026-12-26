@@ -44,3 +44,12 @@ I proposed a simpler way to split Markdown table rows when every pipe is a separ
 한 행의 세로줄이 모두 칸 구분자라면 그 행을 바로 나누도록 제안했습니다. Node 24에서 표 100개가 든 이모지 문서의 파싱 시간 중앙값은 12.97ms에서 10.91ms로 줄었습니다. 표 없는 글은 약 3% 느렸습니다.
 
 [PR #4482](https://github.com/markedjs/marked/pull/4482) · [Measurements · 측정 자료](https://github.com/plumspace/marked/tree/b71f557f7b07967077308bc2a2043f80cdd5b409/benchmarks/table-splitting)
+
+<!-- plum:date 2026-12-20 -->
+### 2026-12-20 · fonttools/fonttools
+
+I changed how FontTools looks up glyphs in VARC fonts. On CPython 3.14, a full pass over advance widths was 10.8–11.1× faster across four Noto CJK test fonts. For just two glyphs, building the index cost more than it saved.
+
+FontTools에서 VARC 글리프를 찾은 위치를 재사용하도록 바꿨습니다. CPython 3.14에서 Noto CJK 테스트 글꼴 4종의 전체 글자 폭을 읽는 속도가 10.8~11.1배 빨라졌습니다. 두 글자만 읽을 때는 색인을 만드는 비용이 더 컸습니다.
+
+[PR #4574](https://github.com/fonttools/fonttools/pull/4574) · [Measurements · 측정 자료](https://github.com/plumspace/fonttools/tree/c8f5ce3056cd73012610aec79f4964a8e2c82392/Benchmarks/varc)

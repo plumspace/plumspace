@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2026-12-27 -->
+### 2026-12-27 · mozman/ezdxf
+
+Streaming vertices into the path builder cut median contour extraction on 59 polylines in usa.dxf from 14.16 to 9.35 ms. Including the file read, the gain was 12%. The map has no arcs. A separate test with 24 arcs changed little. Codex helped with the patch and measurements.
+
+지도 파일 usa.dxf의 경계선 59개를 처리할 때 꼭짓점을 목록에 담지 않고 하나씩 넘겼습니다. 윤곽선 추출 시간의 중앙값은 14.16ms에서 9.35ms로 줄었고, 파일 읽기까지 포함하면 약 12% 단축됐습니다. 이 지도에는 직선만 있습니다. 원호 24개로 따로 측정하니 차이가 작았습니다. 코드 수정과 측정에 Codex를 활용했습니다.
+
+[PR #1603](https://github.com/mozman/ezdxf/pull/1603) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/1d5f8f59dcbd2d2b60c5a7f383fbf50e2e6e6b90/benchmarks/lwpolyline-paths)
+
 <!-- plum:date 2026-12-26 -->
 ### 2026-12-26 · mozman/ezdxf
 

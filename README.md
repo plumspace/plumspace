@@ -36,6 +36,15 @@ Each result is for the named workload. Follow the numbers for raw samples and tr
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-28 -->
+### 2026-12-28 · Leaflet/Leaflet
+
+Reusing checkboxes kept keyboard focus when another overlay changed. With the list open, showing and clearing 52 GeoJSON layers took a median of 1.85 ms, down from 20.825 ms in 16 paired Chromium trials including layout. The collapsed case showed no clear gain. OpenAI Codex wrote and tested the patch.
+
+다른 레이어를 켜도 스페이스바로 원래 체크박스를 선택할 수 있도록 키보드 포커스를 유지했습니다. Chromium에서 목록을 열고 GeoJSON 레이어 52개를 모두 켰다가 끄는 작업을 원본과 수정본에서 번갈아 16회씩 측정했습니다. 화면 배치 계산을 포함한 중앙값은 20.825ms에서 1.85ms로 줄었습니다. 목록을 접으면 차이가 뚜렷하지 않았습니다. 수정과 검증은 OpenAI Codex가 수행했습니다.
+
+[PR #10814](https://github.com/Leaflet/Leaflet/pull/10814) · [Measurements · 측정 자료](https://github.com/plumspace/Leaflet/tree/2a5d62d8fb1853d0de5f545e448b5d301287c47d/benchmarks/visible-overlay-toggles)
+
 <!-- plum:date 2026-12-27 -->
 ### 2026-12-27 · mozman/ezdxf
 
@@ -53,15 +62,6 @@ Following a maintainer’s suggestion, I changed ezdxf to read the vertex format
 관리자의 제안에 따라 ezdxf에서 꼭짓점을 한 묶음씩 추가할 때 형식을 한 번만 해석하도록 바꿨습니다. 꼭짓점 5,650개로 이루어진 지도 경계선 59개를 다시 만드는 시간의 중앙값이 7.93ms에서 4.45ms로 줄었습니다. 빈 입력은 2.0% 더 걸렸습니다.
 
 [PR #1584](https://github.com/mozman/ezdxf/pull/1584) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/5f4e37fca088b275d69482efbc4b23c6262e1027/benchmarks/lwpolyline-format)
-
-<!-- plum:date 2026-12-24 -->
-### 2026-12-24 · mozman/ezdxf
-
-I changed ezdxf to add vertices in batches. Converting 193 map rings with 5,667 vertices to DXF polylines took a median of 9.94 ms, down from 31.16 ms. Peak traced memory rose by 5 KB. A single point took 3.5% longer.
-
-ezdxf에서 꼭짓점을 한꺼번에 추가하도록 바꿨습니다. 꼭짓점 5,667개로 이루어진 지도 경계선 193개를 DXF 폴리선으로 변환하는 데 걸린 시간의 중앙값은 31.16ms에서 9.94ms로 줄었습니다. 최대 메모리 사용량은 측정 기준으로 5KB 늘었고, 점 하나를 넣을 때는 3.5% 더 걸렸습니다.
-
-[PR #1552](https://github.com/mozman/ezdxf/pull/1552) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/7fd76a04876e1240c15a9ff860216600dbe40d9f/benchmarks/lwpolyline-points)
 
 [Daily archive · 일별 기록](research/README.md)
 

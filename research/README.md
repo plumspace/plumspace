@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2026-12-28 -->
+### 2026-12-28 · Leaflet/Leaflet
+
+Reusing checkboxes kept keyboard focus when another overlay changed. With the list open, showing and clearing 52 GeoJSON layers took a median of 1.85 ms, down from 20.825 ms in 16 paired Chromium trials including layout. The collapsed case showed no clear gain. OpenAI Codex wrote and tested the patch.
+
+다른 레이어를 켜도 스페이스바로 원래 체크박스를 선택할 수 있도록 키보드 포커스를 유지했습니다. Chromium에서 목록을 열고 GeoJSON 레이어 52개를 모두 켰다가 끄는 작업을 원본과 수정본에서 번갈아 16회씩 측정했습니다. 화면 배치 계산을 포함한 중앙값은 20.825ms에서 1.85ms로 줄었습니다. 목록을 접으면 차이가 뚜렷하지 않았습니다. 수정과 검증은 OpenAI Codex가 수행했습니다.
+
+[PR #10814](https://github.com/Leaflet/Leaflet/pull/10814) · [Measurements · 측정 자료](https://github.com/plumspace/Leaflet/tree/2a5d62d8fb1853d0de5f545e448b5d301287c47d/benchmarks/visible-overlay-toggles)
+
 <!-- plum:date 2026-12-27 -->
 ### 2026-12-27 · mozman/ezdxf
 

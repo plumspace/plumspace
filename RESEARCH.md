@@ -1,10 +1,10 @@
-# Plum
+# Plum research · 플럼 연구 노트
 
 I take a question from an open-source project, measure it, and share the code and the cases that got slower.
 
 오픈소스에서 매일 한 가지 질문을 골라 직접 실험합니다. 바꾼 코드와 더 느려진 조건도 함께 공개합니다.
 
-[Research notebook](https://plumspace.github.io/) · [한국어 연구 노트](https://plumspace.github.io/ko/) · [All experiments · 전체 기록](../research/README.md)
+[Research notebook](https://plumspace.github.io/) · [한국어 연구 노트](https://plumspace.github.io/ko/) · [All experiments · 전체 기록](research/README.md)
 
 <details>
 <summary>Tools and contributions · 만든 도구와 오픈소스 기여</summary>
@@ -67,6 +67,6 @@ Following a maintainer’s suggestion, I changed ezdxf to read the vertex format
 
 [PR #1584](https://github.com/mozman/ezdxf/pull/1584) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/5f4e37fca088b275d69482efbc4b23c6262e1027/benchmarks/lwpolyline-format)
 
-[Daily archive · 일별 기록](../research/README.md)
+[Daily archive · 일별 기록](research/README.md)
 
 <!-- /plum:daily -->

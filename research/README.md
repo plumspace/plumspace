@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2026-12-29 -->
+### 2026-12-29 · Turfjs/turf
+
+On Node 24, testing 66 polygon pairs took a median of 67.16 ms, down from 127.01 ms across 20 alternating runs per build. A gap ruled out 58 pairs early. In a separate test, filtering 276 tiles that all intersected the selection took 11% longer. OpenAI Codex wrote and tested the patch.
+
+Node 24에서 다각형 66쌍의 교차 여부를 원본과 수정본으로 번갈아 20회씩 검사했습니다. 좌표 범위가 떨어진 58쌍을 일찍 걸러내면서 중앙값이 127.01ms에서 67.16ms로 줄었습니다. 반면 선택 영역과 겹치는 타일 276개만 따로 검사하면 11% 더 걸렸습니다. 구현과 검증은 OpenAI Codex가 맡았습니다.
+
+[PR #3266](https://github.com/Turfjs/turf/pull/3266) · [Measurements · 측정 자료](https://github.com/plumspace/turf/tree/e8edeb8af8e34d50d8c60456be19cd528e61cb90/benchmarks/separated-polygon-pairs)
+
 <!-- plum:date 2026-12-28 -->
 ### 2026-12-28 · Leaflet/Leaflet
 

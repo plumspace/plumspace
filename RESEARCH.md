@@ -40,6 +40,15 @@ Each result is for the named workload. Follow the numbers for raw samples and tr
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-29 -->
+### 2026-12-29 · Turfjs/turf
+
+On Node 24, testing 66 polygon pairs took a median of 67.16 ms, down from 127.01 ms across 20 alternating runs per build. A gap ruled out 58 pairs early. In a separate test, filtering 276 tiles that all intersected the selection took 11% longer. OpenAI Codex wrote and tested the patch.
+
+Node 24에서 다각형 66쌍의 교차 여부를 원본과 수정본으로 번갈아 20회씩 검사했습니다. 좌표 범위가 떨어진 58쌍을 일찍 걸러내면서 중앙값이 127.01ms에서 67.16ms로 줄었습니다. 반면 선택 영역과 겹치는 타일 276개만 따로 검사하면 11% 더 걸렸습니다. 구현과 검증은 OpenAI Codex가 맡았습니다.
+
+[PR #3266](https://github.com/Turfjs/turf/pull/3266) · [Measurements · 측정 자료](https://github.com/plumspace/turf/tree/e8edeb8af8e34d50d8c60456be19cd528e61cb90/benchmarks/separated-polygon-pairs)
+
 <!-- plum:date 2026-12-28 -->
 ### 2026-12-28 · Leaflet/Leaflet
 
@@ -57,15 +66,6 @@ Streaming vertices into the path builder cut median contour extraction on 59 pol
 지도 파일 usa.dxf의 경계선 59개를 처리할 때 꼭짓점을 목록에 담지 않고 하나씩 넘겼습니다. 윤곽선 추출 시간의 중앙값은 14.16ms에서 9.35ms로 줄었고, 파일 읽기까지 포함하면 약 12% 단축됐습니다. 이 지도에는 직선만 있습니다. 원호 24개로 따로 측정하니 차이가 작았습니다. 코드 수정과 측정에 Codex를 활용했습니다.
 
 [PR #1603](https://github.com/mozman/ezdxf/pull/1603) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/1d5f8f59dcbd2d2b60c5a7f383fbf50e2e6e6b90/benchmarks/lwpolyline-paths)
-
-<!-- plum:date 2026-12-26 -->
-### 2026-12-26 · mozman/ezdxf
-
-Following a maintainer’s suggestion, I changed ezdxf to read the vertex format once per batch of points. Rebuilding 59 map polylines with 5,650 vertices took a median of 4.45 ms, down from 7.93 ms. Empty input took 2.0% longer.
-
-관리자의 제안에 따라 ezdxf에서 꼭짓점을 한 묶음씩 추가할 때 형식을 한 번만 해석하도록 바꿨습니다. 꼭짓점 5,650개로 이루어진 지도 경계선 59개를 다시 만드는 시간의 중앙값이 7.93ms에서 4.45ms로 줄었습니다. 빈 입력은 2.0% 더 걸렸습니다.
-
-[PR #1584](https://github.com/mozman/ezdxf/pull/1584) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/5f4e37fca088b275d69482efbc4b23c6262e1027/benchmarks/lwpolyline-format)
 
 [Daily archive · 일별 기록](research/README.md)
 

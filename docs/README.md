@@ -1,15 +1,17 @@
-<img src="./assets/one-question-a-day.svg" width="100%" alt="Plum — One question a day">
+# Plum
 
 I take a question from an open-source project, measure it, and share the code and the cases that got slower.
 
 오픈소스에서 매일 한 가지 질문을 골라 직접 실험합니다. 바꾼 코드와 더 느려진 조건도 함께 공개합니다.
 
-[Research notebook](https://plumspace.github.io/) · [한국어 연구 노트](https://plumspace.github.io/ko/) · [GitHub](https://github.com/plumspace?tab=repositories)
+[Research notebook](https://plumspace.github.io/) · [한국어 연구 노트](https://plumspace.github.io/ko/) · [All experiments · 전체 기록](../research/README.md)
 
-## Tools · 직접 만든 도구
+<details>
+<summary>Tools and contributions · 만든 도구와 오픈소스 기여</summary>
 
 | Project | What it does · 쓰임새 |
 | --- | --- |
+| [Plum Office](https://github.com/plumspace/plum-office) | Assign work to AI teams and compare drafts side by side.<br>AI 팀에 일을 나누고 두 결과를 나란히 비교합니다. [소개](https://plumspace.github.io/plum-office/) · [Releases](https://github.com/plumspace/plum-office/releases) |
 | [Plum Steps](https://plumspace.github.io/plum-steps/) | Turn a screen recording into a clickable, editable HTML guide.<br>화면 녹화를 클릭하며 따라 하는 가이드로 만듭니다. [사용 예제](https://plumspace.github.io/ko/guide.html) · [Source](https://github.com/plumspace/plum-steps) |
 | [Plum Bench](https://plumspace.github.io/compare/) | Compare timings locally and export an SVG chart or Markdown table.<br>측정값으로 PR에 넣을 표와 그래프를 만듭니다. [한국어](https://plumspace.github.io/ko/compare/) · [Offline](https://plumspace.github.io/compare/plum-bench.html) |
 | [zipstage-check](https://github.com/plumspace/zipstage-check) | Compare a release ZIP with its staging folder in CI or on your machine.<br>배포 ZIP에 빠지거나 잘못 들어간 파일을 확인합니다. [사용법](https://github.com/plumspace/zipstage-check/blob/main/README.ko.md) · [Benchmarks](https://github.com/plumspace/zipstage-check/tree/main/benchmarks) |
@@ -32,6 +34,8 @@ Each result is for the named workload. Follow the numbers for raw samples and tr
 - [Leaflet #10788](https://github.com/Leaflet/Leaflet/pull/10788) · [Pan a fully visible route](https://plumspace.github.io/notes/leaflet-clipping/) · [경로 전체가 보일 때 지도 이동](https://plumspace.github.io/ko/notes/leaflet-clipping/) · Chromium SVG **0.731 → 0.174 ms**
 - [pyparsing #819](https://github.com/pyparsing/pyparsing/pull/819) · [Parse 64 quoted lines](https://plumspace.github.io/notes/pyparsing-strings/) · [따옴표로 감싼 문장 64개 읽기](https://plumspace.github.io/ko/notes/pyparsing-strings/) · Python 3.11 **1.363 → 0.581 ms**
 - [Pillow #11074](https://github.com/python-pillow/Pillow/pull/11074) · [Save the first GIF frame](https://plumspace.github.io/notes/pillow-palette/) · [색상표를 줄여 GIF 첫 장 저장](https://plumspace.github.io/ko/notes/pillow-palette/) · **0.358 → 0.280 ms**
+
+</details>
 
 ## Research notes · 연구 기록
 
@@ -63,6 +67,6 @@ Following a maintainer’s suggestion, I changed ezdxf to read the vertex format
 
 [PR #1584](https://github.com/mozman/ezdxf/pull/1584) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/5f4e37fca088b275d69482efbc4b23c6262e1027/benchmarks/lwpolyline-format)
 
-[Daily archive · 일별 기록](research/README.md)
+[Daily archive · 일별 기록](../research/README.md)
 
 <!-- /plum:daily -->

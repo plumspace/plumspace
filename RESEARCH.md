@@ -40,6 +40,15 @@ Each result is for the named workload. Follow the numbers for raw samples and tr
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-30 -->
+### 2026-12-30 · pyparsing/pyparsing
+
+Recording source positions for 8,907 tokens took 42.27 ms instead of 134.05 ms on CPython 3.11.9 (medians of 20 paired runs). Reusing the previous position helped in one document. Checking the same offset across 65 documents twice took 63 µs instead of 50 µs. OpenAI Codex wrote and tested the patch.
+
+토큰 8,907개에 원문 위치를 붙일 때 직전 위치를 활용하니 CPython 3.11.9에서 처리 시간이 134.05ms에서 42.27ms로 줄었습니다. 원본과 수정본을 20회씩 번갈아 측정한 중앙값입니다. 문서 65개의 같은 위치를 두 번씩 조회할 때는 50µs에서 63µs로 늘었습니다. 구현과 검증은 OpenAI Codex가 맡았습니다.
+
+[PR #839](https://github.com/pyparsing/pyparsing/pull/839) · [Measurements · 측정 자료](https://github.com/plumspace/pyparsing/tree/26834d05e02b1b78839f2794c0b3774cf66f0068/benchmarks/line-number-lookups)
+
 <!-- plum:date 2026-12-29 -->
 ### 2026-12-29 · Turfjs/turf
 
@@ -57,15 +66,6 @@ Reusing checkboxes kept keyboard focus when another overlay changed. With the li
 다른 레이어를 켜도 스페이스바로 원래 체크박스를 선택할 수 있도록 키보드 포커스를 유지했습니다. Chromium에서 목록을 열고 GeoJSON 레이어 52개를 모두 켰다가 끄는 작업을 원본과 수정본에서 번갈아 16회씩 측정했습니다. 화면 배치 계산을 포함한 중앙값은 20.825ms에서 1.85ms로 줄었습니다. 목록을 접으면 차이가 뚜렷하지 않았습니다. 수정과 검증은 OpenAI Codex가 수행했습니다.
 
 [PR #10814](https://github.com/Leaflet/Leaflet/pull/10814) · [Measurements · 측정 자료](https://github.com/plumspace/Leaflet/tree/2a5d62d8fb1853d0de5f545e448b5d301287c47d/benchmarks/visible-overlay-toggles)
-
-<!-- plum:date 2026-12-27 -->
-### 2026-12-27 · mozman/ezdxf
-
-Streaming vertices into the path builder cut median contour extraction on 59 polylines in usa.dxf from 14.16 to 9.35 ms. Including the file read, the gain was 12%. The map has no arcs. A separate test with 24 arcs changed little. Codex helped with the patch and measurements.
-
-지도 파일 usa.dxf의 경계선 59개를 처리할 때 꼭짓점을 목록에 담지 않고 하나씩 넘겼습니다. 윤곽선 추출 시간의 중앙값은 14.16ms에서 9.35ms로 줄었고, 파일 읽기까지 포함하면 약 12% 단축됐습니다. 이 지도에는 직선만 있습니다. 원호 24개로 따로 측정하니 차이가 작았습니다. 코드 수정과 측정에 Codex를 활용했습니다.
-
-[PR #1603](https://github.com/mozman/ezdxf/pull/1603) · [Measurements · 측정 자료](https://github.com/plumspace/ezdxf/tree/1d5f8f59dcbd2d2b60c5a7f383fbf50e2e6e6b90/benchmarks/lwpolyline-paths)
 
 [Daily archive · 일별 기록](research/README.md)
 

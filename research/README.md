@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2026-12-30 -->
+### 2026-12-30 · pyparsing/pyparsing
+
+Recording source positions for 8,907 tokens took 42.27 ms instead of 134.05 ms on CPython 3.11.9 (medians of 20 paired runs). Reusing the previous position helped in one document. Checking the same offset across 65 documents twice took 63 µs instead of 50 µs. OpenAI Codex wrote and tested the patch.
+
+토큰 8,907개에 원문 위치를 붙일 때 직전 위치를 활용하니 CPython 3.11.9에서 처리 시간이 134.05ms에서 42.27ms로 줄었습니다. 원본과 수정본을 20회씩 번갈아 측정한 중앙값입니다. 문서 65개의 같은 위치를 두 번씩 조회할 때는 50µs에서 63µs로 늘었습니다. 구현과 검증은 OpenAI Codex가 맡았습니다.
+
+[PR #839](https://github.com/pyparsing/pyparsing/pull/839) · [Measurements · 측정 자료](https://github.com/plumspace/pyparsing/tree/26834d05e02b1b78839f2794c0b3774cf66f0068/benchmarks/line-number-lookups)
+
 <!-- plum:date 2026-12-29 -->
 ### 2026-12-29 · Turfjs/turf
 

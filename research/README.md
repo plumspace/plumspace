@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2026-12-31 -->
+### 2026-12-31 · fonttools/fonttools
+
+Opening Noto Sans SignWriting, reading glyph order, editing the underline and saving in memory went from 457 to 131 ms (medians of 20 alternating pairs, CPython 3.11.9). It stores 38,001 extra glyph names. Noto Sans KR stores none in post and took 0.5% longer. OpenAI Codex wrote and tested the patch.
+
+Noto Sans SignWriting을 메모리에서 열어 글리프 순서를 읽고 밑줄 위치를 바꿔 저장하는 시간이 457ms에서 131ms로 줄었습니다. CPython 3.11.9에서 원본과 수정본을 번갈아 20회씩 측정한 중앙값입니다. 이 글꼴에는 추가 이름이 38,001개 있습니다. post 표에 이름을 저장하지 않는 Noto Sans KR은 0.5% 더 걸렸습니다. OpenAI Codex가 구현하고 검증했습니다.
+
+[PR #4625](https://github.com/fonttools/fonttools/pull/4625) · [Measurements · 측정 자료](https://github.com/plumspace/fonttools/tree/aeef842f483d1c8a0dd4b96e05b99799a03a56d7/benchmarks/post-name-encoding)
+
 <!-- plum:date 2026-12-30 -->
 ### 2026-12-30 · pyparsing/pyparsing
 

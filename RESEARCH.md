@@ -40,6 +40,15 @@ Each result is for the named workload. Follow the numbers for raw samples and tr
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2026-12-31 -->
+### 2026-12-31 · fonttools/fonttools
+
+Opening Noto Sans SignWriting, reading glyph order, editing the underline and saving in memory went from 457 to 131 ms (medians of 20 alternating pairs, CPython 3.11.9). It stores 38,001 extra glyph names. Noto Sans KR stores none in post and took 0.5% longer. OpenAI Codex wrote and tested the patch.
+
+Noto Sans SignWriting을 메모리에서 열어 글리프 순서를 읽고 밑줄 위치를 바꿔 저장하는 시간이 457ms에서 131ms로 줄었습니다. CPython 3.11.9에서 원본과 수정본을 번갈아 20회씩 측정한 중앙값입니다. 이 글꼴에는 추가 이름이 38,001개 있습니다. post 표에 이름을 저장하지 않는 Noto Sans KR은 0.5% 더 걸렸습니다. OpenAI Codex가 구현하고 검증했습니다.
+
+[PR #4625](https://github.com/fonttools/fonttools/pull/4625) · [Measurements · 측정 자료](https://github.com/plumspace/fonttools/tree/aeef842f483d1c8a0dd4b96e05b99799a03a56d7/benchmarks/post-name-encoding)
+
 <!-- plum:date 2026-12-30 -->
 ### 2026-12-30 · pyparsing/pyparsing
 
@@ -57,15 +66,6 @@ On Node 24, testing 66 polygon pairs took a median of 67.16 ms, down from 127.01
 Node 24에서 다각형 66쌍의 교차 여부를 원본과 수정본으로 번갈아 20회씩 검사했습니다. 좌표 범위가 떨어진 58쌍을 일찍 걸러내면서 중앙값이 127.01ms에서 67.16ms로 줄었습니다. 반면 선택 영역과 겹치는 타일 276개만 따로 검사하면 11% 더 걸렸습니다. 구현과 검증은 OpenAI Codex가 맡았습니다.
 
 [PR #3266](https://github.com/Turfjs/turf/pull/3266) · [Measurements · 측정 자료](https://github.com/plumspace/turf/tree/e8edeb8af8e34d50d8c60456be19cd528e61cb90/benchmarks/separated-polygon-pairs)
-
-<!-- plum:date 2026-12-28 -->
-### 2026-12-28 · Leaflet/Leaflet
-
-Reusing checkboxes kept keyboard focus when another overlay changed. With the list open, showing and clearing 52 GeoJSON layers took a median of 1.85 ms, down from 20.825 ms in 16 paired Chromium trials including layout. The collapsed case showed no clear gain. OpenAI Codex wrote and tested the patch.
-
-다른 레이어를 켜도 스페이스바로 원래 체크박스를 선택할 수 있도록 키보드 포커스를 유지했습니다. Chromium에서 목록을 열고 GeoJSON 레이어 52개를 모두 켰다가 끄는 작업을 원본과 수정본에서 번갈아 16회씩 측정했습니다. 화면 배치 계산을 포함한 중앙값은 20.825ms에서 1.85ms로 줄었습니다. 목록을 접으면 차이가 뚜렷하지 않았습니다. 수정과 검증은 OpenAI Codex가 수행했습니다.
-
-[PR #10814](https://github.com/Leaflet/Leaflet/pull/10814) · [Measurements · 측정 자료](https://github.com/plumspace/Leaflet/tree/2a5d62d8fb1853d0de5f545e448b5d301287c47d/benchmarks/visible-overlay-toggles)
 
 [Daily archive · 일별 기록](research/README.md)
 

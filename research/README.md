@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2027-01-01 -->
+### 2027-01-01 · python-pillow/Pillow
+
+Measuring and drawing four labels at different sizes on a 320×240 image took 1.189 ms, down from 1.357 ms including copy and pixel export (medians of 32 pairs, CPython 3.11.9). Caching the decoded font retained about 13 KB. The first load and a preloaded font showed no clear gain. OpenAI Codex wrote and tested the change.
+
+320×240 이미지에 크기가 다른 라벨 네 개를 그리는 시간이 1.357ms에서 1.189ms로 줄었습니다. 이미지 복사와 글자 크기 측정, 픽셀 출력을 포함해 CPython 3.11.9에서 32쌍을 비교한 중앙값입니다. 글꼴 데이터를 재사용하면서 약 13KB가 메모리에 남습니다. 처음 불러올 때나 글꼴을 미리 준비한 경우에는 뚜렷한 이득이 없었습니다. OpenAI Codex가 구현하고 검증했습니다.
+
+[PR #11210](https://github.com/python-pillow/Pillow/pull/11210) · [Measurements · 측정 자료](https://github.com/plumspace/Pillow/tree/70b22b8e5b15f38857f50ca5e867fefe4a06f755/benchmarks/default-font-loading)
+
 <!-- plum:date 2026-12-31 -->
 ### 2026-12-31 · fonttools/fonttools
 

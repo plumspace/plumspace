@@ -1,5 +1,14 @@
 # Daily research · 일별 연구 기록
 
+<!-- plum:date 2027-01-02 -->
+### 2027-01-02 · mikedh/trimesh
+
+Seven slices of cycloidal.ply took 80.10 ms instead of 83.74 ms when each contour's closing edge was checked with its other edges. Including all 362 closed polygons, time fell from 132.06 to 128.60 ms (medians of 32 pairs on Windows). One long open chain barely changed. OpenAI Codex wrote and tested the patch.
+
+각 윤곽선의 마지막 점과 첫 점이 이어지는지 다른 선분과 함께 확인했습니다. Windows에서 32쌍을 비교한 결과, cycloidal.ply의 단면 7개를 만드는 시간은 중앙값 83.74ms에서 80.10ms로 줄었습니다. 닫힌 다각형 362개까지 추출하면 132.06ms에서 128.60ms로 줄었고, 긴 열린 경로 하나에서는 차이가 거의 없었습니다. OpenAI Codex가 구현하고 검증했습니다.
+
+[PR #2845](https://github.com/mikedh/trimesh/pull/2845) · [Measurements · 측정 자료](https://github.com/plumspace/trimesh/tree/913b059b2ac5fa4610e8a623f98010ec2abeda3d/benchmarks/contour-closure)
+
 <!-- plum:date 2027-01-01 -->
 ### 2027-01-01 · python-pillow/Pillow
 

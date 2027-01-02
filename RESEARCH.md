@@ -40,6 +40,15 @@ Each result is for the named workload. Follow the numbers for raw samples and tr
 ## Research notes · 연구 기록
 
 <!-- plum:daily -->
+<!-- plum:date 2027-01-02 -->
+### 2027-01-02 · mikedh/trimesh
+
+Seven slices of cycloidal.ply took 80.10 ms instead of 83.74 ms when each contour's closing edge was checked with its other edges. Including all 362 closed polygons, time fell from 132.06 to 128.60 ms (medians of 32 pairs on Windows). One long open chain barely changed. OpenAI Codex wrote and tested the patch.
+
+각 윤곽선의 마지막 점과 첫 점이 이어지는지 다른 선분과 함께 확인했습니다. Windows에서 32쌍을 비교한 결과, cycloidal.ply의 단면 7개를 만드는 시간은 중앙값 83.74ms에서 80.10ms로 줄었습니다. 닫힌 다각형 362개까지 추출하면 132.06ms에서 128.60ms로 줄었고, 긴 열린 경로 하나에서는 차이가 거의 없었습니다. OpenAI Codex가 구현하고 검증했습니다.
+
+[PR #2845](https://github.com/mikedh/trimesh/pull/2845) · [Measurements · 측정 자료](https://github.com/plumspace/trimesh/tree/913b059b2ac5fa4610e8a623f98010ec2abeda3d/benchmarks/contour-closure)
+
 <!-- plum:date 2027-01-01 -->
 ### 2027-01-01 · python-pillow/Pillow
 
@@ -57,15 +66,6 @@ Opening Noto Sans SignWriting, reading glyph order, editing the underline and sa
 Noto Sans SignWriting을 메모리에서 열어 글리프 순서를 읽고 밑줄 위치를 바꿔 저장하는 시간이 457ms에서 131ms로 줄었습니다. CPython 3.11.9에서 원본과 수정본을 번갈아 20회씩 측정한 중앙값입니다. 이 글꼴에는 추가 이름이 38,001개 있습니다. post 표에 이름을 저장하지 않는 Noto Sans KR은 0.5% 더 걸렸습니다. OpenAI Codex가 구현하고 검증했습니다.
 
 [PR #4625](https://github.com/fonttools/fonttools/pull/4625) · [Measurements · 측정 자료](https://github.com/plumspace/fonttools/tree/aeef842f483d1c8a0dd4b96e05b99799a03a56d7/benchmarks/post-name-encoding)
-
-<!-- plum:date 2026-12-30 -->
-### 2026-12-30 · pyparsing/pyparsing
-
-Recording source positions for 8,907 tokens took 42.27 ms instead of 134.05 ms on CPython 3.11.9 (medians of 20 paired runs). Reusing the previous position helped in one document. Checking the same offset across 65 documents twice took 63 µs instead of 50 µs. OpenAI Codex wrote and tested the patch.
-
-토큰 8,907개에 원문 위치를 붙일 때 직전 위치를 활용하니 CPython 3.11.9에서 처리 시간이 134.05ms에서 42.27ms로 줄었습니다. 원본과 수정본을 20회씩 번갈아 측정한 중앙값입니다. 문서 65개의 같은 위치를 두 번씩 조회할 때는 50µs에서 63µs로 늘었습니다. 구현과 검증은 OpenAI Codex가 맡았습니다.
-
-[PR #839](https://github.com/pyparsing/pyparsing/pull/839) · [Measurements · 측정 자료](https://github.com/plumspace/pyparsing/tree/26834d05e02b1b78839f2794c0b3774cf66f0068/benchmarks/line-number-lookups)
 
 [Daily archive · 일별 기록](research/README.md)
 
